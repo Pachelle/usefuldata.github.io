@@ -1,0 +1,205 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIABLES */
+:root {
+    --bg-main: #f0f4f8;        /* gris clair doux */
+    --bg-section: #ffffff;    /* blanc cassé */
+    --bg-alt: #e8f0fe;        /* bleu pastel */
+    --card-bg: #ffffff;
+    --primary: #2563eb;       /* bleu professionnel */
+    --accent: #22c55e;        /* vert doux */
+    --text-main: #1f2937;
+    --text-muted: #4b5563;
+}
+
+/* GLOBAL */
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: linear-gradient(180deg, #f0f4f8, #e2e8f0);
+    color: var(--text-main);
+    line-height: 1.7;
+}
+
+/* HEADER / HERO */
+.hero {
+    background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+    padding-bottom: 3.5rem;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 8%;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* HERO CONTENT */
+.hero-content {
+    text-align: center;
+    margin-top: 3rem;
+    padding: 0 10%;
+}
+
+.hero-content h2 {
+    font-size: 2.3rem;
+    color: var(--primary);
+}
+
+.hero-content p {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
+
+/* SECTIONS */
+.section {
+    padding: 4rem 8%;
+    background: var(--bg-section);
+}
+
+.section.alt {
+    background: var(--bg-alt);
+}
+
+.section h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    color: var(--primary);
+}
+
+/* TEXT */
+.section p {
+    max-width: 850px;
+    color: var(--text-muted);
+}
+
+/* CARDS */
+.cards {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.cards li {
+    background: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cards li:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.12);
+}
+
+/* SKILLS */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.skills-grid span {
+    background: #f8fafc;
+    padding: 0.7rem 1rem;
+    border-radius: 22px;
+    text-align: center;
+    font-size: 0.9rem;
+    border: 1px solid #e5e7eb;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.skills-grid span:hover {
+    background: var(--primary);
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+/* CONTACT */
+#contact a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+#contact a:hover {
+    color: var(--accent);
+}
+
+/* AU REVOIR */
+.farewell {
+    text-align: center;
+    background: linear-gradient(135deg, #e0f2fe, #f0fdf4);
+}
+
+.farewell p {
+    font-size: 1.1rem;
+    margin-top: 1rem;
+    color: var(--text-muted);
+}
+
+/* FOOTER */
+footer {
+    background: #e5e7eb;
+    text-align: center;
+    padding: 1.2rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .hero-content h2 {
+        font-size: 1.8rem;
+    }
+}
+
